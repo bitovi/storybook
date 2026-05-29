@@ -96,6 +96,6 @@
     "parcel": "2.0.1",
     "react": "16.14.0",
     "react-dom": "16.14.0",
-    "storybook": "7.2.0-alpha.0"
+    "storybook": "7.6.21"
   }
 }
