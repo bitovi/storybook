@@ -270,15 +270,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@angular/common@npm:^16.0.0-rc.4":
-  version: 16.2.7
-  resolution: "@angular/common@npm:16.2.7"
+"@angular/common@npm:^20.3.25":
+  version: 20.3.25
+  resolution: "@angular/common@npm:20.3.25"
   dependencies:
     tslib: ^2.3.0
   peerDependencies:
-    "@angular/core": 16.2.7
+    "@angular/core": 20.3.25
     rxjs: ^6.5.3 || ^7.4.0
-  checksum: 6182db26e2c6f8a4cda58ea5573d0884856e2be9d20903e2f495d31e615edc59fc1db135bbe1d1b1b4c534727ee8e307d3f6fc76e190dc90bf19d7cbdde7def5
+  checksum: 6c07c00b04f1f1e6f218f679ffca0732504b8a4a6bff3bc4e48784fb2f85419b0f0987ad67b433783c15452d961cc9776cc83ca497ae8cf1c3593a2ee045cc77
   languageName: node
   linkType: hard
 
@@ -6361,7 +6361,7 @@ __metadata:
     "@angular-devkit/core": ^16.0.0-rc.4
     "@angular/animations": ^16.0.0-rc.4
     "@angular/cli": ^16.0.0-rc.4
-    "@angular/common": ^16.0.0-rc.4
+    "@angular/common": ^20.3.25
     "@angular/compiler": ^16.0.0-rc.4
     "@angular/compiler-cli": ^16.0.0-rc.4
     "@angular/core": ^16.0.0-rc.4
